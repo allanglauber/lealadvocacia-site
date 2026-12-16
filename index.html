@@ -196,6 +196,29 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
 .legal{padding-top:26px;display:grid;gap:8px;font-size:.8rem;color:#7d7362}
 .legal a{color:#c9bc9f}
 
+
+/* ---------- páginas especializadas ---------- */
+.especiais{position:relative;overflow:hidden;padding:clamp(64px,8vw,104px) 0;border-bottom:1px solid rgba(200,161,90,.2)}
+.especiais::before{content:"";position:absolute;right:-10%;top:-30%;width:60%;height:120%;background:radial-gradient(closest-side,rgba(200,161,90,.16),transparent 70%)}
+.especiais .wrap{position:relative}
+.esp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:clamp(36px,5vw,56px)}
+.esp{position:relative;display:flex;flex-direction:column;gap:12px;padding:36px 34px 30px;border:1px solid rgba(200,161,90,.45);text-decoration:none;color:#e9dfcb;background:linear-gradient(160deg,rgba(200,161,90,.08),rgba(200,161,90,0) 60%);transition:border-color .3s,background .3s,transform .3s var(--ease)}
+.esp:hover{border-color:var(--gold-l);background:linear-gradient(160deg,rgba(200,161,90,.16),rgba(200,161,90,.02) 60%);transform:translateY(-3px)}
+.esp-num{font-family:var(--serif);font-style:italic;font-size:2.6rem;line-height:1;color:var(--gold)}
+.esp-tit{font-family:var(--serif);font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.1;color:#fff}
+.esp-txt{color:#b9ad97;font-size:.98rem;max-width:46ch}
+.esp-itens{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.esp-itens span{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d9ccb3;border:1px solid rgba(200,161,90,.3);padding:5px 10px}
+.esp-url{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid rgba(200,161,90,.25);font-weight:700;font-size:.92rem;color:var(--gold-l);overflow-wrap:anywhere}
+.esp-url b{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold-l),var(--gold) 55%,#b48a42);color:#1a1409;font-size:1.1rem;transition:transform .3s var(--ease)}
+.esp:hover .esp-url b{transform:translateX(4px)}
+.area .pagina{margin-top:auto;margin-bottom:14px;display:inline-flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;border:1px solid var(--gold);color:var(--text);text-decoration:none;font-weight:700;font-size:.88rem;transition:background .3s,color .3s}
+.area .pagina:hover{background:var(--ink);color:#f3ead8}
+.area .pagina span{color:var(--gold-d)}
+.area .pagina:hover span{color:var(--gold)}
+@media (max-width:860px){.esp-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.esp{padding:28px 22px 24px}}
+
 /* ---------- barra móvel ---------- */
 .barra{display:none}
 @media (max-width:760px){
@@ -335,6 +358,7 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
             <li>Tribunal do Júri</li>
             <li>Execução penal</li>
           </ul>
+          <a class="pagina" href="https://criminal.lealadvocacia.net/">Ver a página de defesa criminal <span>↗</span></a>
           <a class="link" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso%20criminal.">Conversar sobre um caso criminal <span>→</span></a>
         </article>
 
@@ -349,8 +373,35 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
             <li>Trabalho sem carteira assinada</li>
             <li>Assédio moral</li>
           </ul>
+          <a class="pagina" href="https://landingtrabalhista.lealadvocacia.net/">Ver a página de direitos trabalhistas <span>↗</span></a>
           <a class="link" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20tenho%20uma%20quest%C3%A3o%20trabalhista%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o.">Conversar sobre um caso trabalhista <span>→</span></a>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PÁGINAS ESPECIALIZADAS -->
+  <section class="especiais dark" aria-labelledby="titulo-especiais">
+    <div class="wrap">
+      <div class="sobe">
+        <p class="eyebrow">Páginas especializadas</p>
+        <h2 id="titulo-especiais">Quer saber mais? <em>Veja a página da sua área.</em></h2>
+      </div>
+      <div class="esp-grid">
+        <a class="esp sobe" href="https://criminal.lealadvocacia.net/">
+          <span class="esp-num">II.</span>
+          <span class="esp-tit">Defesa criminal</span>
+          <span class="esp-txt">Orientações para prisão em flagrante, intimação, mandado de busca e audiências, além de artigos para a família entender cada etapa.</span>
+          <span class="esp-itens"><span>Flagrante</span><span>Tribunal do Júri</span><span>Blog</span></span>
+          <span class="esp-url">criminal.lealadvocacia.net <b aria-hidden="true">→</b></span>
+        </a>
+        <a class="esp sobe" href="https://landingtrabalhista.lealadvocacia.net/">
+          <span class="esp-num">III.</span>
+          <span class="esp-tit">Direitos trabalhistas</span>
+          <span class="esp-txt">Agende uma videochamada de 15 minutos, responda a triagem de 4 perguntas e faça uma estimativa dos valores na calculadora.</span>
+          <span class="esp-itens"><span>Videochamada</span><span>Triagem</span><span>Calculadora</span></span>
+          <span class="esp-url">landingtrabalhista.lealadvocacia.net <b aria-hidden="true">→</b></span>
+        </a>
       </div>
     </div>
   </section>
@@ -489,7 +540,11 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
         <p>Advocacia civil, criminal e trabalhista em Parauapebas e no sul e sudeste do Pará.</p>
       </div>
       <div>
-        <h4>Contato</h4>
+        <h4>Páginas</h4>
+        <p><a href="https://criminal.lealadvocacia.net/">Defesa criminal</a></p>
+        <p><a href="https://criminal.lealadvocacia.net/blog/">Blog criminal</a></p>
+        <p><a href="https://landingtrabalhista.lealadvocacia.net/">Direitos trabalhistas</a></p>
+        <h4 style="margin-top:22px">Contato</h4>
         <p><a href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">WhatsApp (94) 98116-6475</a></p>
         <p><a href="tel:+5594981166475">Telefone (94) 98116-6475</a></p>
       </div>
