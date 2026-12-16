@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leal Advocacia | Advogado civil, criminal e trabalhista em Parauapebas-PA</title>
+<meta name="description" content="Leal Advocacia: atuação em direito civil, criminal e trabalhista em Parauapebas e no sul e sudeste do Pará. Atendimento presencial e online com o Dr. Allan Glauber Anchieta Leal, OAB/PA nº 28.596.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Leal Advocacia | Civil, criminal e trabalhista em Parauapebas">
+<meta property="og:description" content="Atendimento direto com o advogado, presencial em Parauapebas e online.">
+<meta property="og:image" content="img/allan-retrato.jpg">
+<meta name="theme-color" content="#0f0d0a">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f0d0a;--ink2:#1a1712;--ink3:#26221b;
+  --gold:#c8a15a;--gold-l:#e7cf98;--gold-d:#8f6f33;
+  --cream:#f4eee2;--paper:#fbf8f1;--text:#1f1b16;--muted:#655c4f;--line:#e2d8c4;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);line-height:1.65;font-size:1.02rem;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+
+/* ---------- elementos comuns ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:.74rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d)}
+.eyebrow::before,.eyebrow.dupla::after{content:"";width:34px;height:1px;background:currentColor;opacity:.8}
+.dark .eyebrow{color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,4.2vw,3.3rem);margin-top:14px}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+.lead{color:var(--muted);max-width:60ch;margin-top:16px;font-size:1.06rem}
+.dark .lead{color:#b9ad97}
+section{padding:clamp(72px,10vw,128px) 0}
+.dark{background:var(--ink);color:#efe6d4}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:2px;font-weight:700;font-size:.95rem;text-decoration:none;letter-spacing:.02em;transition:transform .25s var(--ease),background .25s,box-shadow .25s,color .25s;border:1px solid transparent}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-ouro{background:linear-gradient(135deg,var(--gold-l),var(--gold) 55%,#b48a42);color:#1a1409;box-shadow:0 10px 30px -12px rgba(200,161,90,.7)}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(200,161,90,.85)}
+.btn-linha{border-color:rgba(231,207,152,.5);color:#f1e6cf}
+.btn-linha:hover{border-color:var(--gold-l);background:rgba(231,207,152,.08)}
+.btn-escuro{background:var(--ink);color:#f3ead8}
+.btn-escuro:hover{background:var(--ink3);transform:translateY(-2px)}
+
+/* ---------- cabeçalho ---------- */
+.topo{position:sticky;top:0;z-index:30;background:rgba(15,13,10,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,161,90,.18)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
+.marca img{height:64px;width:auto}
+.menu{display:flex;gap:32px;list-style:none}
+.menu a{color:#d9ccb3;text-decoration:none;font-size:.86rem;font-weight:600;letter-spacing:.06em;position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .3s var(--ease)}
+.menu a:hover{color:#fff}.menu a:hover::after{right:0}
+.topo .btn{padding:11px 18px;font-size:.85rem}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(56px,8vw,96px) 0 0}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto 30%;height:120%;background:radial-gradient(closest-side,rgba(200,161,90,.22),rgba(200,161,90,0) 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(231,207,152,.045) 1px,transparent 1px);background-size:100% 46px;mask-image:linear-gradient(to bottom,#000,transparent 80%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 80%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(36px,6vw,84px);align-items:end}
+.hero-texto{padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(2.5rem,4.6vw,4.1rem);color:#f5ecdb;margin-top:22px;max-width:16ch}
+.hero .sub{color:#c5b9a2;font-size:1.12rem;max-width:52ch;margin-top:24px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.selos{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(200,161,90,.2);font-size:.84rem;color:#a99d86}
+.selos span{display:inline-flex;align-items:center;gap:9px}
+.selos span::before{content:"";width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+
+.arco{position:relative;justify-self:center;width:min(100%,430px)}
+.arco .moldura{position:absolute;inset:-14px -14px 0 14px;border:1px solid rgba(200,161,90,.55);border-bottom:0;border-radius:999px 999px 0 0}
+.arco .foto{position:relative;aspect-ratio:4/5.2;border-radius:999px 999px 0 0;overflow:hidden;background:var(--ink3)}
+.arco .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.arco .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(to top,rgba(15,13,10,.85),transparent)}
+.arco figcaption{position:absolute;left:0;right:0;bottom:22px;text-align:center;z-index:2;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#e9dcc0}
+.arco figcaption strong{display:block;font-family:var(--serif);font-size:1.45rem;letter-spacing:0;text-transform:none;font-weight:500;color:#fff}
+
+.faixa-areas{position:relative;z-index:1;border-top:1px solid rgba(200,161,90,.22);background:var(--ink2)}
+.faixa-areas ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr)}
+.faixa-areas a{display:flex;align-items:baseline;justify-content:center;gap:14px;padding:26px 12px;text-decoration:none;font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.9rem);color:#efe3c8;transition:background .3s,color .3s}
+.faixa-areas li+li a{border-left:1px solid rgba(200,161,90,.18)}
+.faixa-areas a small{font-family:var(--sans);font-size:.72rem;letter-spacing:.2em;color:var(--gold)}
+.faixa-areas a:hover{background:rgba(200,161,90,.08);color:#fff}
+
+/* ---------- áreas ---------- */
+.areas{background:var(--paper)}
+.cab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(44px,6vw,72px)}
+.cab .lead{justify-self:end}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area{position:relative;padding:44px 36px 40px;display:flex;flex-direction:column;transition:background .4s var(--ease)}
+.area+.area{border-left:1px solid var(--line)}
+.area::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--gold);transition:width .5s var(--ease)}
+.area:hover{background:#fff}
+.area:hover::before{width:100%}
+.num{font-family:var(--serif);font-style:italic;font-size:3.4rem;line-height:1;color:var(--gold)}
+.area h3{font-size:2rem;margin-top:18px}
+.area>p{color:var(--muted);margin-top:12px;font-size:.98rem}
+.area ul{list-style:none;margin:24px 0 30px;display:grid;gap:11px}
+.area li{display:flex;gap:12px;font-size:.95rem;line-height:1.45}
+.area li::before{content:"";flex:none;width:6px;height:6px;margin-top:.5em;transform:rotate(45deg);border:1px solid var(--gold-d)}
+.area .link{margin-top:auto;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.9rem;color:var(--text);text-decoration:none;letter-spacing:.02em}
+.area .link span{display:inline-block;transition:transform .3s var(--ease);color:var(--gold-d)}
+.area .link:hover span{transform:translateX(6px)}
+
+/* ---------- criminal ---------- */
+.criminal{position:relative;overflow:hidden}
+.criminal::before{content:"";position:absolute;left:-15%;bottom:-40%;width:70%;height:110%;background:radial-gradient(closest-side,rgba(200,161,90,.16),transparent 70%)}
+.crim-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,7vw,96px);align-items:center}
+.crim-foto{position:relative}
+.crim-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 30%;filter:saturate(.85) contrast(1.05)}
+.crim-foto::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(200,161,90,.45);z-index:-1}
+.crim-foto .tag{position:absolute;left:-1px;bottom:28px;background:var(--gold);color:#1a1409;padding:10px 16px;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.direitos{list-style:none;margin:34px 0 38px;display:grid;gap:0;border-top:1px solid rgba(200,161,90,.2)}
+.direitos li{display:grid;grid-template-columns:48px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid rgba(200,161,90,.2);color:#d8ccb5}
+.direitos b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.6rem;color:var(--gold);line-height:1.1}
+.direitos strong{color:#fff;font-weight:600}
+.nota{font-size:.82rem;color:#8f846f;margin-top:18px}
+
+/* ---------- quem atende ---------- */
+.sobre{background:var(--cream)}
+.sobre-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,100px);align-items:center}
+.retrato{position:relative;max-width:470px}
+.retrato img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.retrato::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--gold);z-index:0}
+.retrato img{position:relative;z-index:1}
+.oab{display:inline-block;margin-top:14px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d)}
+.destaque{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.4vw,1.95rem);line-height:1.3;margin:30px 0 22px;padding-left:24px;border-left:2px solid var(--gold);color:#2a241c}
+.sobre p.texto{color:var(--muted)}
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px;padding-top:30px;border-top:1px solid var(--line)}
+.pilares h3{font-size:1.3rem}
+.pilares p{font-size:.88rem;color:var(--muted);margin-top:6px;line-height:1.5}
+
+/* ---------- como funciona ---------- */
+.passos{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:clamp(44px,6vw,70px);counter-reset:p;position:relative}
+.passos::before{content:"";position:absolute;top:27px;left:28px;right:28px;height:1px;background:linear-gradient(90deg,var(--gold),rgba(200,161,90,.15))}
+.passos li{counter-increment:p;position:relative}
+.passos li::before{content:counter(p,upper-roman);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--paper);border:1px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--gold-d);position:relative}
+.passos h3{font-size:1.55rem;margin-top:22px}
+.passos p{color:var(--muted);font-size:.95rem;margin-top:8px}
+.online{margin-top:clamp(48px,6vw,72px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:28px 32px;background:var(--ink);color:#e9dfcb}
+.online h3{font-size:1.7rem;color:#fff}
+.online p{color:#b8ac95;font-size:.95rem;margin-top:4px}
+
+/* ---------- onde estamos ---------- */
+.local{background:var(--cream)}
+.local-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,80px);align-items:start}
+.fachada{position:relative}
+.fachada img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.fachada figcaption{font-size:.8rem;color:var(--muted);margin-top:10px}
+.endereco{font-family:var(--serif);font-size:1.6rem;line-height:1.3;margin-top:20px}
+.cidades{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+.cidades li{padding:7px 14px;border:1px solid #d6c8ab;font-size:.85rem;font-weight:600;color:#4b4235;background:rgba(255,255,255,.5)}
+.mapa{border:1px solid var(--line);background:#fff;padding:6px}
+.mapa iframe{display:block;width:100%;height:300px;border:0;filter:grayscale(.35) sepia(.15)}
+.local .acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn-claro{border-color:#cdbb97;color:var(--text)}
+.btn-claro:hover{border-color:var(--gold-d);background:#fff}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px 0;font-family:var(--serif);font-size:1.45rem;line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font-family:var(--sans);font-size:1.1rem;color:var(--gold-d);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);padding:0 50px 24px 0}
+
+/* ---------- chamada final ---------- */
+.final{text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(200,161,90,.2),transparent 70%)}
+.final .wrap{position:relative}
+.final img.emblema{width:86px;margin:0 auto 26px}
+.final h2{font-size:clamp(2.3rem,5vw,3.9rem);max-width:16ch;margin-inline:auto;color:#f5ecdb}
+.final .lead{margin-inline:auto}
+.final .ctas{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:36px}
+
+/* ---------- rodapé ---------- */
+footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
+.rod{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid rgba(200,161,90,.15)}
+.rod img{height:74px;width:auto;margin-bottom:16px}
+.rod h4{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.rod a{color:#d8ccb4;text-decoration:none}.rod a:hover{color:#fff}
+.rod p+p{margin-top:6px}
+.legal{padding-top:26px;display:grid;gap:8px;font-size:.8rem;color:#7d7362}
+.legal a{color:#c9bc9f}
+
+/* ---------- barra móvel ---------- */
+.barra{display:none}
+@media (max-width:760px){
+  .barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px;background:rgba(15,13,10,.96);border-top:1px solid rgba(200,161,90,.25)}
+  .barra a{flex:1;padding:14px}
+  body{padding-bottom:76px}
+}
+
+/* ---------- animações ---------- */
+.sobe{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.sobe.visivel{opacity:1;transform:none}
+.hero .sobe{transition-delay:calc(var(--i,0) * 110ms)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}.sobe{opacity:1;transform:none}}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1000px){
+  .menu{display:none}
+  .cards{grid-template-columns:1fr}
+  .area+.area{border-left:0;border-top:1px solid var(--line)}
+  .passos{grid-template-columns:repeat(2,1fr)}.passos::before{display:none}
+  .rod{grid-template-columns:1fr 1fr}.rod>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .hero-grid,.crim-grid,.sobre-grid,.local-grid,.faq-grid,.cab{grid-template-columns:1fr}
+  .cab .lead{justify-self:start}
+  .hero-texto{padding-bottom:0}
+  .arco{width:min(78%,360px);margin-top:8px}
+  .crim-foto{max-width:420px}
+  .crim-foto img{aspect-ratio:1/1;object-position:70% 40%}
+  .retrato{max-width:380px;margin-left:18px}
+  .fachada{max-width:420px}
+}
+@media (max-width:600px){
+  .topo .wrap{height:68px}.marca img{height:50px}
+  .topo .btn span{display:none}.topo .btn{padding:11px 13px}
+  .faixa-areas a{flex-direction:column;align-items:center;gap:4px;padding:20px 6px}
+  .pilares{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr}
+  .hero .ctas .btn,.final .ctas .btn,.online .btn,.local .acoes .btn{width:100%}
+  .area{padding:36px 4px 34px}
+  .faq summary{font-size:1.25rem}.faq details p{padding-right:0}
+  .rod{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Leal Advocacia, início"><img src="img/logo-dourado.png" alt="Leal Advocacia" width="560" height="333"></a>
+    <nav aria-label="Seções do site">
+      <ul class="menu">
+        <li><a href="#areas">Áreas de atuação</a></li>
+        <li><a href="#quem-atende">Quem atende</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#onde-estamos">Onde estamos</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20z" stroke-linejoin="round"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 1c-1-.4-1.9-1.3-2.3-2.3l1-1-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg>
+      <span>Falar no WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <section class="hero dark" aria-labelledby="titulo">
+    <div class="wrap hero-grid">
+      <div class="hero-texto">
+        <p class="eyebrow sobe" style="--i:0">Advocacia em Parauapebas · PA</p>
+        <h1 id="titulo" class="sobe" style="--i:1">Advocacia <em>civil, criminal</em> e <em>trabalhista</em>, com atendimento próximo.</h1>
+        <p class="sub sobe" style="--i:2">Você fala direto com o advogado, entende cada etapa com clareza e acompanha o seu caso de perto, no escritório ou por videochamada.</p>
+        <div class="ctas sobe" style="--i:3">
+          <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20z" stroke-linejoin="round"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 1c-1-.4-1.9-1.3-2.3-2.3l1-1-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg>
+            Falar no WhatsApp
+          </a>
+          <a class="btn btn-linha" href="tel:+5594981166475">Ligar (94) 98116-6475</a>
+        </div>
+        <div class="selos sobe" style="--i:4">
+          <span>OAB/PA nº 28.596</span>
+          <span>Atendimento presencial e online</span>
+          <span>Sul e sudeste do Pará</span>
+        </div>
+      </div>
+      <figure class="arco sobe" style="--i:2">
+        <div class="moldura" aria-hidden="true"></div>
+        <div class="foto"><img src="img/allan-retrato.jpg" alt="Dr. Allan Glauber Anchieta Leal em seu escritório" width="701" height="960" fetchpriority="high"></div>
+        <figcaption><strong>Dr. Allan Glauber</strong>Advogado · OAB/PA 28.596</figcaption>
+      </figure>
+    </div>
+    <nav class="faixa-areas" aria-label="Áreas de atuação">
+      <ul class="wrap">
+        <li><a href="#civil"><small>I</small>Civil</a></li>
+        <li><a href="#criminal"><small>II</small>Criminal</a></li>
+        <li><a href="#trabalhista"><small>III</small>Trabalhista</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- ÁREAS -->
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="cab">
+        <div class="sobe">
+          <p class="eyebrow">Áreas de atuação</p>
+          <h2>Três áreas, <em>o mesmo cuidado</em> com cada caso.</h2>
+        </div>
+        <p class="lead sobe">Cada situação é analisada com atenção aos documentos, aos prazos e ao que é mais importante para você. Veja em que podemos ajudar.</p>
+      </div>
+
+      <div class="cards">
+        <article class="area sobe" id="civil">
+          <span class="num">I.</span>
+          <h3>Direito Civil</h3>
+          <p>Questões do dia a dia que envolvem contratos, família, patrimônio e relações de consumo.</p>
+          <ul>
+            <li>Contratos, cobranças e indenizações</li>
+            <li>Direito do consumidor</li>
+            <li>Família: divórcio, pensão e guarda</li>
+            <li>Inventário e partilha de bens</li>
+            <li>Imóveis, posse e usucapião</li>
+          </ul>
+          <a class="link" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20tenho%20uma%20quest%C3%A3o%20de%20direito%20civil%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o.">Conversar sobre um caso cível <span>→</span></a>
+        </article>
+
+        <article class="area sobe" id="criminal">
+          <span class="num">II.</span>
+          <h3>Direito Criminal</h3>
+          <p>Atuação desde a fase de investigação até o julgamento, inclusive no Tribunal do Júri.</p>
+          <ul>
+            <li>Prisão em flagrante e audiência de custódia</li>
+            <li>Inquérito, intimação e depoimento</li>
+            <li>Processos e audiências criminais</li>
+            <li>Tribunal do Júri</li>
+            <li>Execução penal</li>
+          </ul>
+          <a class="link" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso%20criminal.">Conversar sobre um caso criminal <span>→</span></a>
+        </article>
+
+        <article class="area sobe" id="trabalhista">
+          <span class="num">III.</span>
+          <h3>Direito Trabalhista</h3>
+          <p>Orientação para quem teve direitos do trabalho desrespeitados durante ou depois do contrato.</p>
+          <ul>
+            <li>Rescisão e verbas não pagas</li>
+            <li>Horas extras e adicionais</li>
+            <li>Acidente e doença do trabalho</li>
+            <li>Trabalho sem carteira assinada</li>
+            <li>Assédio moral</li>
+          </ul>
+          <a class="link" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20tenho%20uma%20quest%C3%A3o%20trabalhista%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o.">Conversar sobre um caso trabalhista <span>→</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRIMINAL URGENTE -->
+  <section class="criminal dark" aria-labelledby="titulo-urgente">
+    <div class="wrap crim-grid">
+      <figure class="crim-foto sobe">
+        <img src="img/allan-juri.jpg" alt="Dr. Allan Glauber Anchieta Leal de beca em sessão do Tribunal do Júri" width="830" height="1100" loading="lazy">
+        <figcaption class="tag">Tribunal do Júri</figcaption>
+      </figure>
+      <div class="sobe">
+        <p class="eyebrow">Defesa criminal</p>
+        <h2 id="titulo-urgente">Em uma situação urgente, <em>o tempo conta.</em></h2>
+        <p class="lead">Prisão em flagrante, intimação para depor, mandado de busca. Nessas horas, falar logo com um advogado ajuda você e a sua família a entender os direitos e os próximos passos.</p>
+        <ul class="direitos">
+          <li><b>i.</b><span><strong>Você tem direito ao silêncio</strong> e não é obrigado a produzir prova contra si mesmo.</span></li>
+          <li><b>ii.</b><span><strong>Quem é preso em flagrante</strong> deve ser apresentado a um juiz na audiência de custódia, em regra em até 24 horas.</span></li>
+          <li><b>iii.</b><span><strong>Antes de depor, tenha um advogado ao seu lado.</strong> Guarde documentos e mensagens, sem apagar nada.</span></li>
+        </ul>
+        <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso%20criminal.">Preciso de orientação criminal</a>
+        <p class="nota">Orientações gerais. Cada caso tem particularidades e precisa ser analisado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM ATENDE -->
+  <section class="sobre" id="quem-atende">
+    <div class="wrap sobre-grid">
+      <figure class="retrato sobe">
+        <img src="img/allan-escritorio.jpg" alt="Retrato do Dr. Allan Glauber Anchieta Leal" width="830" height="1100" loading="lazy">
+      </figure>
+      <div class="sobe">
+        <p class="eyebrow">Quem atende</p>
+        <h2>Dr. Allan Glauber <em>Anchieta Leal</em></h2>
+        <span class="oab">Advogado · OAB/PA nº 28.596</span>
+        <p class="destaque">Cada caso envolve uma pessoa, uma família e um futuro. Por isso, ouvir com atenção vem antes de qualquer estratégia.</p>
+        <p class="texto">O atendimento é feito diretamente pelo advogado. O cliente e os familiares são ouvidos com calma e recebem explicações claras sobre cada etapa. A atuação é construída a partir do estudo detalhado dos documentos e dos autos, com controle rigoroso dos prazos.</p>
+        <div class="pilares">
+          <div><h3>Escuta atenta</h3><p>Você conta a sua história e é ouvido sem pressa.</p></div>
+          <div><h3>Clareza</h3><p>Cada passo explicado em linguagem simples.</p></div>
+          <div><h3>Proximidade</h3><p>Informações constantes sobre o andamento do caso.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sobe">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato <em>ao acompanhamento.</em></h2>
+      </div>
+      <ol class="passos">
+        <li class="sobe"><h3>Primeiro contato</h3><p>Você conta a situação por WhatsApp ou telefone. A conversa é confidencial.</p></li>
+        <li class="sobe"><h3>Análise do caso</h3><p>O advogado verifica os documentos, o procedimento e os prazos envolvidos.</p></li>
+        <li class="sobe"><h3>Orientação</h3><p>Você recebe as opções e os próximos passos, explicados com clareza.</p></li>
+        <li class="sobe"><h3>Acompanhamento</h3><p>Você é informado sobre cada etapa, do início ao fim do processo.</p></li>
+      </ol>
+      <div class="online sobe">
+        <div>
+          <h3>Prefere uma reunião online?</h3>
+          <p>Marcamos uma conversa pelo Microsoft Teams. Pelo WhatsApp, combinamos o horário e enviamos o link.</p>
+        </div>
+        <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Quero%20solicitar%20uma%20reuni%C3%A3o%20online%20pelo%20Teams.">Solicitar reunião online</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONDE ESTAMOS -->
+  <section class="local" id="onde-estamos">
+    <div class="wrap local-grid">
+      <figure class="fachada sobe">
+        <img src="img/fachada.jpg" alt="Fachada do escritório Leal Advogados em Parauapebas" width="830" height="1100" loading="lazy">
+        <figcaption>Nosso escritório em Parauapebas.</figcaption>
+      </figure>
+      <div class="sobe">
+        <p class="eyebrow">Onde estamos</p>
+        <h2>Atendimento em Parauapebas <em>e região.</em></h2>
+        <p class="endereco">Rua Kalapalo, Quadra 61, Lote 20<br>Parque dos Carajás, Parauapebas-PA</p>
+        <ul class="cidades" aria-label="Cidades atendidas">
+          <li>Parauapebas</li><li>Canaã dos Carajás</li><li>Marabá</li><li>Curionópolis</li><li>Eldorado dos Carajás</li><li>Sapucaia</li><li>Xinguara</li><li>Redenção</li><li>Água Azul do Norte</li><li>Ourilândia do Norte</li>
+        </ul>
+        <div class="mapa">
+          <iframe src="https://maps.google.com/maps?q=-6.075656,-49.872231&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa do escritório Leal Advocacia" allowfullscreen></iframe>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-escuro" href="https://www.google.com/maps/search/?api=1&amp;query=-6.075656,-49.872231" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          <a class="btn btn-claro" href="tel:+5594981166475">Ligar (94) 98116-6475</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="wrap faq-grid">
+      <div class="sobe">
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Antes de <em>falar com a gente.</em></h2>
+        <p class="lead">Se a sua dúvida não estiver aqui, pergunte pelo WhatsApp.</p>
+      </div>
+      <div class="sobe">
+        <details><summary>Preciso ir ao escritório para a primeira conversa?</summary><p>Não necessariamente. O primeiro contato pode ser feito por WhatsApp ou telefone. Depois, definimos juntos se o atendimento será presencial ou online.</p></details>
+        <details><summary>Quanto custam os honorários?</summary><p>Os honorários dependem do tipo e da complexidade do caso. Eles são definidos em contrato escrito, depois da análise inicial, e explicados com transparência.</p></details>
+        <details><summary>Vocês atendem em outras cidades?</summary><p>Sim, atendemos Parauapebas e diversas cidades do sul e sudeste do Pará, presencialmente ou por videochamada. Informe a cidade e a fase do caso que o escritório responde sobre o atendimento.</p></details>
+        <details><summary>Que documentos devo separar?</summary><p>Tudo o que tiver relação com o caso: contratos, mensagens, intimações, holerites, carteira de trabalho, boletins de ocorrência ou decisões. Não apague nada. Na conversa inicial, o advogado indica o que mais será necessário.</p></details>
+        <details><summary>As minhas informações ficam em sigilo?</summary><p>Sim. O que você conta ao advogado é protegido pelo sigilo profissional, e o uso de dados neste site segue a LGPD.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAMADA FINAL -->
+  <section class="final dark">
+    <div class="wrap sobe">
+      <img class="emblema" src="img/favicon.png" alt="" width="192" height="192">
+      <h2>Conte o seu caso. <em>Vamos conversar.</em></h2>
+      <p class="lead">Mande uma mensagem ou ligue. O advogado retorna para entender a sua situação.</p>
+      <div class="ctas">
+        <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.1L4 20z" stroke-linejoin="round"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 1c-1-.4-1.9-1.3-2.3-2.3l1-1-1-2L9 9.5z" fill="currentColor" stroke="none"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a class="btn btn-linha" href="tel:+5594981166475">Ligar (94) 98116-6475</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rod">
+      <div>
+        <img src="img/logo-dourado.png" alt="Leal Advocacia" width="560" height="333" loading="lazy">
+        <p>Advocacia civil, criminal e trabalhista em Parauapebas e no sul e sudeste do Pará.</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">WhatsApp (94) 98116-6475</a></p>
+        <p><a href="tel:+5594981166475">Telefone (94) 98116-6475</a></p>
+      </div>
+      <div>
+        <h4>Endereço</h4>
+        <p>Rua Kalapalo, Quadra 61, Lote 20<br>Parque dos Carajás, Parauapebas-PA</p>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Leal Advocacia. Allan Glauber Anchieta Leal, OAB/PA nº 28.596.</p>
+      <p>Este site tem caráter informativo. As orientações são gerais e não substituem a análise do seu caso. Não há garantia de resultado.</p>
+      <p><a href="privacidade.html">Política de Privacidade</a> · &copy; 2026 Leal Advocacia. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contato rápido">
+  <a class="btn btn-ouro" href="https://wa.me/5594981166475?text=Ol%C3%A1%2C%20gostaria%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20caso.">WhatsApp</a>
+  <a class="btn btn-linha" href="tel:+5594981166475">Ligar</a>
+</nav>
+
+<div id="cookies" hidden style="position:fixed;left:12px;right:12px;bottom:88px;max-width:720px;margin:0 auto;background:#fbf8f1;border:1px solid #e2d8c4;padding:16px 18px;box-shadow:0 16px 40px rgba(0,0,0,.25);z-index:50;font-size:.9rem;color:#1f1b16">
+<p style="margin:0 0 12px">Usamos cookies de medição de anúncios (Meta Pixel) para entender as visitas a este site. Você pode aceitar ou recusar. Veja a <a href="privacidade.html">Política de Privacidade</a>.</p>
+<div style="display:flex;gap:8px;justify-content:flex-end"><button id="ck-no" type="button" style="padding:10px 16px;border:1px solid #0f0d0a;background:transparent;color:#0f0d0a;font-weight:700;cursor:pointer;font-family:inherit">Recusar</button><button id="ck-yes" type="button" style="padding:10px 16px;border:0;background:#0f0d0a;color:#f3ead8;font-weight:700;cursor:pointer;font-family:inherit">Aceitar</button></div>
+</div>
+
+<script>
+(function(){
+  /* animação ao rolar */
+  var itens = document.querySelectorAll('.sobe');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entradas){
+      entradas.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visivel'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    itens.forEach(function(el){ io.observe(el); });
+  } else {
+    itens.forEach(function(el){ el.classList.add('visivel'); });
+  }
+
+  /* Meta Pixel só com consentimento */
+  var ID = '315144547036011';
+  function carregarPixel(){
+    if(window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', ID);
+    fbq('track', 'PageView');
+  }
+  var box = document.getElementById('cookies');
+  var escolha = null;
+  try { escolha = localStorage.getItem('lc_cookies'); } catch(e) {}
+  if(escolha === 'sim') carregarPixel();
+  else if(!escolha) box.hidden = false;
+  document.getElementById('ck-yes').onclick = function(){
+    try { localStorage.setItem('lc_cookies','sim'); } catch(e) {}
+    box.hidden = true; carregarPixel();
+  };
+  document.getElementById('ck-no').onclick = function(){
+    try { localStorage.setItem('lc_cookies','nao'); } catch(e) {}
+    box.hidden = true;
+  };
+  document.querySelectorAll('a[href*="wa.me"], a[href^="tel:"]').forEach(function(a){
+    a.addEventListener('click', function(){ if(window.fbq) fbq('track','Contact'); });
+  });
+})();
+</script>
+</body>
+</html>
