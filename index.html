@@ -219,6 +219,25 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
 @media (max-width:860px){.esp-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.esp{padding:28px 22px 24px}}
 
+
+/* ---------- avaliações ---------- */
+.avaliacoes{background:var(--paper);border-top:1px solid var(--line)}
+.nota{display:flex;align-items:center;gap:22px;justify-self:end}
+.nota-num{font-family:var(--serif);font-size:clamp(3.6rem,6vw,4.8rem);line-height:1;color:var(--text)}
+.nota-info{display:flex;flex-direction:column;gap:6px;font-size:.9rem;color:var(--muted)}
+.estrelas{color:var(--gold);letter-spacing:.18em;font-size:1.05rem;line-height:1}
+.depo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.depo blockquote{position:relative;margin:0;padding:30px 28px 26px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.depo blockquote::before{content:"\201C";position:absolute;top:-6px;right:22px;font-family:var(--serif);font-size:5rem;line-height:1;color:rgba(200,161,90,.35)}
+.depo p{font-family:var(--serif);font-size:1.28rem;line-height:1.4;color:var(--text)}
+.depo .autor{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:14px;border-top:1px solid var(--line);font-size:.86rem;font-weight:700;color:var(--text)}
+.depo .autor span{font-weight:500;color:var(--muted);font-size:.8rem}
+.aval-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:clamp(32px,4vw,44px)}
+.aval-acoes small{color:var(--muted);font-size:.82rem;flex-basis:100%}
+@media (max-width:960px){.depo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:860px){.nota{justify-self:start}}
+@media (max-width:600px){.depo{grid-template-columns:minmax(0,1fr)}.depo p{font-size:1.18rem}}
+
 /* ---------- barra móvel ---------- */
 .barra{display:none}
 @media (max-width:760px){
@@ -444,6 +463,35 @@ footer{background:#0a0907;color:#9c917d;padding:56px 0 40px;font-size:.86rem}
           <div><h3>Clareza</h3><p>Cada passo explicado em linguagem simples.</p></div>
           <div><h3>Proximidade</h3><p>Informações constantes sobre o andamento do caso.</p></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section class="avaliacoes" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
+    <div class="wrap">
+      <div class="cab">
+        <div class="sobe">
+          <p class="eyebrow">Avaliações no Google</p>
+          <h2 id="titulo-avaliacoes">O que dizem <em>sobre o atendimento.</em></h2>
+        </div>
+        <div class="nota sobe">
+          <span class="nota-num">4,9</span>
+          <span class="nota-info"><span class="estrelas" aria-hidden="true">★★★★★</span><span>Média de 47 avaliações no Google</span></span>
+        </div>
+      </div>
+      <div class="depo">
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Excelente advogado! Extremamente atencioso e proativo.</p><div class="autor">Ana L.<span>Avaliação no Google</span></div></blockquote>
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Me senti bastante acolhida, o Dr. Allan foi muito prestativo e me ajudou a resolver meu problema da melhor maneira.</p><div class="autor">Jardy C.<span>Avaliação no Google</span></div></blockquote>
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Atendimento nota 10, muito honesto, sempre me mantendo informado sobre o processo.</p><div class="autor">Tony<span>Avaliação no Google</span></div></blockquote>
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Sempre competente. Profissional excelente. Eu recomendo.</p><div class="autor">Carlos C.<span>Avaliação no Google</span></div></blockquote>
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Muito bom, um excelente profissional.</p><div class="autor">Maria W.<span>Avaliação no Google</span></div></blockquote>
+        <blockquote class="sobe"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>Ótimo advogado.</p><div class="autor">Luyza V.<span>Avaliação no Google</span></div></blockquote>
+      </div>
+      <div class="aval-acoes sobe">
+        <a class="btn btn-ouro" href="https://search.google.com/local/reviews?placeid=ChIJS3snbKdR3ZIRq_hySiFU0Rk" target="_blank" rel="noopener">Ver todas no Google <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-claro" href="https://search.google.com/local/writereview?placeid=ChIJS3snbKdR3ZIRq_hySiFU0Rk" target="_blank" rel="noopener">Já foi atendido? Deixe sua avaliação</a>
+        <small>Trechos de avaliações públicas, reproduzidos com o primeiro nome e a inicial do autor. Cada caso é único e não há garantia de resultado.</small>
       </div>
     </div>
   </section>
