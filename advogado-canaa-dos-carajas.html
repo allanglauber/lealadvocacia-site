@@ -172,7 +172,7 @@
 </nav>
 
 <div id="cookies" hidden style="position:fixed;left:12px;right:12px;bottom:88px;max-width:720px;margin:0 auto;background:#fbf8f1;border:1px solid #e2d8c4;padding:16px 18px;box-shadow:0 16px 40px rgba(0,0,0,.25);z-index:50;font-size:.9rem;color:#1f1b16">
-<p style="margin:0 0 12px">Usamos cookies de medição de anúncios (Meta Pixel) para entender as visitas a este site. Você pode aceitar ou recusar. Veja a <a href="/privacidade.html">Política de Privacidade</a>.</p>
+<p style="margin:0 0 12px">Usamos cookies do Google Analytics e do Meta Pixel para medir as visitas e os anúncios. Você pode aceitar ou recusar. Veja a <a href="/privacidade.html">Política de Privacidade</a>.</p>
 <div style="display:flex;gap:8px;justify-content:flex-end"><button id="ck-no" type="button" style="padding:10px 16px;border:1px solid #0f0d0a;background:transparent;color:#0f0d0a;font-weight:700;cursor:pointer;font-family:inherit">Recusar</button><button id="ck-yes" type="button" style="padding:10px 16px;border:0;background:#0f0d0a;color:#f3ead8;font-weight:700;cursor:pointer;font-family:inherit">Aceitar</button></div>
 </div>
 
@@ -199,15 +199,15 @@
   }
   var box = document.getElementById('cookies');
   var escolha = null;
-  try { escolha = localStorage.getItem('lc_cookies'); } catch(e) {}
+  try { escolha = localStorage.getItem('lc_cookies2'); } catch(e) {}
   if(escolha === 'sim') carregarPixel();
   else if(!escolha) box.hidden = false;
   document.getElementById('ck-yes').onclick = function(){
-    try { localStorage.setItem('lc_cookies','sim'); } catch(e) {}
+    try { localStorage.setItem('lc_cookies2','sim'); } catch(e) {}
     box.hidden = true; carregarPixel();
   };
   document.getElementById('ck-no').onclick = function(){
-    try { localStorage.setItem('lc_cookies','nao'); } catch(e) {}
+    try { localStorage.setItem('lc_cookies2','nao'); } catch(e) {}
     box.hidden = true;
   };
   document.querySelectorAll('a[href*="wa.me"], a[href^="tel:"]').forEach(function(a){
@@ -215,5 +215,6 @@
   });
 })();
 </script>
+<script src="/analytics.js" defer></script>
 </body>
 </html>
